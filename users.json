@@ -1,0 +1,10 @@
+{
+    "harleen23": {
+        "name": "harleen",
+        "pin": "1234",
+        "balance": 1000,
+        "history": [],
+        "attempts": 0,
+        "locked": false
+    }
+}
